@@ -22,12 +22,12 @@
       errQty: 'Please enter a number of items of 1 or more (whole numbers only).'
     },
     sw: {
-      net: 'Bei bila VAT', vat: 'VAT (18%)', gross: 'Bei pamoja na VAT', unit: 'Kwa kila kipande, pamoja na VAT',
-      unitNet: 'Kwa kila kipande, bila VAT', qty: 'Idadi ya vipande',
+      net: 'Bei bila VAT', vat: 'VAT (18%)', gross: 'Bei pamoja na VAT', unit: 'Kwa kila kipande (unit), pamoja na VAT',
+      unitNet: 'Kwa kila kipande (unit), bila VAT', qty: 'Idadi ya vipande (units)',
       bigAdd: 'Bei pamoja na VAT', bigRemove: 'VAT iliyomo ndani ya bei hii',
       shareAdd: 'Hesabu ya kuongeza VAT (Tanzania, 18%)', shareRemove: 'Hesabu ya kutoa VAT (Tanzania, 18%)',
       err: 'Tafadhali andika kiasi cha pesa (namba tu, 0 au zaidi).',
-      errQty: 'Tafadhali andika idadi ya vipande (namba kamili, 1 au zaidi).'
+      errQty: 'Tafadhali andika idadi ya vipande (units): namba kamili, 1 au zaidi.'
     }
   };
 
