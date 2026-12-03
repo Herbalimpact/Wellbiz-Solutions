@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loan Calculator Tanzania: Monthly Repayment, Flat vs Reducing Balance — Wellbiz Solutions</title>
+<meta name="description" content="Free loan repayment calculator for Tanzania. See your monthly payment, total interest and a month-by-month table, and compare flat-rate and reducing-balance interest.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.wellbizsolutions.co.site/loan-calculator.html">
+<link rel="alternate" hreflang="en" href="https://www.wellbizsolutions.co.site/loan-calculator.html">
+<link rel="alternate" hreflang="sw" href="https://www.wellbizsolutions.co.site/loan-calculator-sw.html">
+<link rel="alternate" hreflang="x-default" href="https://www.wellbizsolutions.co.site/loan-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wellbiz Solutions">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Free Loan Calculator: Monthly Repayment, Total Interest and Flat vs Reducing Balance">
+<meta property="og:description" content="Free loan repayment calculator for Tanzania. See your monthly payment, total interest and a month-by-month table, and compare flat-rate and reducing-balance interest.">
+<meta property="og:url" content="https://www.wellbizsolutions.co.site/loan-calculator.html">
+<meta property="og:image" content="https://www.wellbizsolutions.co.site/assets/images/og-loan-calculator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.wellbizsolutions.co.site/assets/images/og-loan-calculator.jpg">
+<link rel="stylesheet" href="/css/calc-kit.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"WebApplication","name":"Loan Repayment Calculator (Flat vs Reducing Balance)","url":"https://www.wellbizsolutions.co.site/loan-calculator.html","inLanguage":"en","applicationCategory":"FinanceApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free loan repayment calculator for Tanzania. See your monthly payment, total interest and a month-by-month table, and compare flat-rate and reducing-balance interest.","publisher":{"@type":"Organization","name":"Wellbiz Solutions","url":"https://www.wellbizsolutions.co.site/"}},
+ {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between flat rate and reducing balance?","acceptedAnswer":{"@type":"Answer","text":"With a reducing balance, you pay interest only on the money you still owe, so the interest falls every month. With a flat rate, interest is charged on the full loan for the whole term. At the same quoted rate, a flat-rate loan always costs more when you repay over more than one month."}},{"@type":"Question","name":"How do I calculate my monthly loan payment?","acceptedAnswer":{"@type":"Answer","text":"For a reducing-balance loan: payment = P × r ÷ (1 − (1 + r)^−n), where P is the loan, r the monthly rate and n the number of months. For TSh 5,000,000 at 18% a year over 24 months, r = 1.5% and the payment is about TSh 249,621."}},{"@type":"Question","name":"Are flat-rate loans allowed in Tanzania?","acceptedAnswer":{"@type":"Answer","text":"The Bank of Tanzania Financial Consumer Protection (Amendment) Regulations 2025 (GN No. 298) require lenders supervised by the Bank of Tanzania to use the reducing balance method. SACCOS, community groups and informal lenders may still quote flat rates, so always ask which method is used."}},{"@type":"Question","name":"My lender quotes interest per month. What do I enter?","acceptedAnswer":{"@type":"Answer","text":"Type the monthly rate and choose \"Per month\". For example, 5% a month for 6 months on TSh 500,000 at a flat rate is TSh 150,000 interest. The calculator converts it and shows the real yearly cost."}},{"@type":"Question","name":"Does this include loan fees and insurance?","acceptedAnswer":{"@type":"Answer","text":"Only if you type them into the fees box. Fees such as processing charges and loan insurance are added to the total cost of the loan, not to the monthly payment. Ask your lender for a written list of every fee before you sign."}}]}
+]}
+</script>
+<link rel="icon" href="/assets/images/logo.png">
+<link rel="stylesheet" href="/css/style.css">
+<style>.ck{--ck-accent:var(--maroon);--ck-accent-2:var(--maroon-bright);--ck-ink:var(--ink);--ck-soft:var(--paper-2);--ck-line:var(--line-on-paper);--ck-head:var(--display);--ck-body:var(--body);}</style>
+</head>
+<body data-page="tools">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="header-root"></div>
+<main id="main">
+  <section class="page-hero on-ink">
+    <div class="wrap">
+      <div class="eyebrow">Free Tool</div>
+      <h1>Loan repayment calculator</h1>
+      <p class="lede">Find your monthly payment, the total interest and what you pay back in full. Compare a flat-rate loan with a reducing-balance loan before you sign.</p>
+    </div>
+  </section>
+  <section class="section-pad on-paper">
+    <div class="wrap">
+  <!-- ===== CALCULATOR (calc-kit v1) ===== -->
+  <div class="ck" id="calc">
+    <div class="ck-lang"><a href="/loan-calculator-sw.html" hreflang="sw" lang="sw">🇹🇿 Soma kwa Kiswahili</a></div>
+
+    <form class="ck-form" id="ck-form" novalidate>
+      <div class="ck-row">
+        <div class="ck-field"><label for="amount">Amount you want to borrow (TSh)</label><span class="ck-hint">The loan before interest</span><input id="amount" inputmode="decimal" min="0" value="5,000,000" autocomplete="off"></div>
+        <div class="ck-field"><label for="months">Number of months</label><span class="ck-hint">How long you have to pay it back (1 to 360)</span><input id="months" inputmode="numeric" min="1" max="360" value="24" autocomplete="off"></div>
+      </div>
+      <div class="ck-row">
+        <div class="ck-field"><label for="rate">Interest rate (%)</label><span class="ck-hint">As written in your loan offer</span><input id="rate" inputmode="decimal" min="0" max="300" value="18" autocomplete="off"></div>
+        <div class="ck-field"><label for="unit">The rate is charged</label><span class="ck-hint">Many microfinance lenders quote a rate per month</span><select id="unit"><option value="year" selected>Per year</option><option value="month">Per month</option></select></div>
+      </div>
+      <div class="ck-toggle" role="radiogroup" aria-label="How is the interest worked out?">
+        <label><input type="radio" name="method" value="reducing" checked> Reducing balance</label>
+        <label><input type="radio" name="method" value="flat"> Flat rate</label>
+      </div>
+      <div class="ck-field"><label for="fees">One-off fees and charges (TSh, optional)</label><span class="ck-hint">Processing fee, insurance and so on. Leave at 0 if none</span><input id="fees" inputmode="decimal" min="0" value="0" autocomplete="off"></div>
+      <p class="ck-error" id="ck-error" role="alert"></p>
+      <div class="ck-btns">
+        <button class="ck-btn" type="submit">Calculate</button>
+        <button class="ck-btn ck-ghost" type="reset">Reset</button>
+      </div>
+    </form>
+
+    <div class="ck-result" id="ck-result" aria-live="polite" hidden>
+      <h2>Monthly payment</h2>
+      <div class="ck-big" id="ck-big"></div>
+      <ul class="ck-lines" id="ck-lines"></ul>
+      <div class="ck-table-wrap" id="loan-table"></div>
+      <div class="ck-btns"><button class="ck-btn ck-ghost" type="button" id="loan-more" hidden>Show all months</button></div>
+      <div class="ck-btns"><a class="ck-btn ck-wa" data-ck-share href="#">Share on WhatsApp</a></div>
+    </div>
+
+    <!-- "Email me my results": hidden until a Brevo form URL goes in data-ck-email-action (plan row 18) -->
+    <div class="ck-email" data-ck-email data-ck-email-action="" hidden>
+      <h3>Email me my results</h3>
+      <form method="post" target="_blank">
+        <input type="email" name="EMAIL" placeholder="Your email address" autocomplete="email" required>
+        <input type="hidden" name="RESULTS" value="">
+        <button class="ck-btn" type="submit">Send</button>
+      </form>
+      <p class="ck-email-msg" role="status"></p>
+      <small>We will also send you occasional free tips. Unsubscribe any time.</small>
+    </div>
+
+    <div class="ck-disclaimer">This calculator gives an estimate only. It is not financial or legal advice. Your lender may add fees, insurance or a different payment date, so the real figures can differ. Always ask your bank, SACCO or lender for the full repayment schedule and the total cost in writing before you sign.</div>
+
+    <div class="ck-product">
+      <h3>Make the repayments fit your budget</h3>
+      <p>A loan is only safe if the monthly payment fits your pay. Our <strong>Personal Finance kit</strong> helps you build a monthly budget, plan your debts and start saving, step by step, with ready-to-use tools.</p>
+      <p><a class="ck-btn" href="https://payhip.com/b/Peasp" target="_blank" rel="noopener">Get the Personal Finance kit on Payhip</a></p>
+    </div>
+
+    <div class="ck-sources">
+      <span class="ck-checked" data-ck-checked="2026-12-03"></span>
+      <ul>
+        <li><a href="https://www.bot.go.tz/Publications/Acts,%20Regulations,%20Circulars,%20Guidelines/Regulations/en/2025061918261266.pdf" target="_blank" rel="noopener">Bank of Tanzania — Financial Consumer Protection (Amendment) Regulations 2025, GN No. 298: lenders supervised by the BoT must use the reducing balance method</a></li>
+        <li><a href="https://openstax.org/books/principles-finance-2e/pages/8-3-loan-amortization" target="_blank" rel="noopener">OpenStax, Principles of Finance 2e — 8.3 Loan Amortization (the monthly payment formula)</a></li>
+        <li><a href="https://www.mondaq.com/Article/877042" target="_blank" rel="noopener">Mondaq — Microfinance Act 2018: SACCOS supervised by TCDC, community groups by local councils</a></li>
+      </ul>
+    </div>
+  </div>
+  <!-- ===== /CALCULATOR ===== -->
+
+    </div>
+  </section>
+  <section class="section-pad on-paper" style="padding-top:0">
+    <div class="wrap">
+  <article class="ck-explainer">
+    <h2>How this loan calculator works</h2>
+    <p>Type in the amount you want to borrow, the interest rate and the number of months. The calculator shows your <strong>monthly payment</strong>, the <strong>total interest</strong>, the total you pay back and a month-by-month table. It also shows what the same loan would cost with the other way of charging interest, so you can compare offers.</p>
+    <ul>
+      <li><strong>Reducing balance:</strong> each month you pay interest only on what you still owe. As the debt falls, the interest falls too. Monthly payment = P × r ÷ (1 − (1 + r)<sup>−n</sup>), where P is the loan, r the monthly rate (yearly rate ÷ 12) and n the number of months.</li>
+      <li><strong>Flat rate:</strong> interest is charged on the full loan for the whole period, even after you have paid most of it back. Total interest = loan × yearly rate × years.</li>
+    </ul>
+    <h2>Worked example: the same loan, two prices</h2>
+    <p>Asha borrows <strong>TSh 5,000,000</strong> for 24 months at 18% a year.</p>
+    <ul>
+      <li><strong>Reducing balance:</strong> she pays <strong>TSh 249,621 a month</strong>. Total interest is TSh 990,892, so she pays back TSh 5,990,892. In month 1 the interest is TSh 75,000 (5,000,000 × 1.5%); by the last month it is under TSh 4,000.</li>
+      <li><strong>Flat rate:</strong> interest is 5,000,000 × 18% × 2 years = TSh 1,800,000. She pays <strong>TSh 283,333 a month</strong> and TSh 6,800,000 in total.</li>
+    </ul>
+    <p>Same amount, same "18%", but the flat-rate loan costs <strong>TSh 809,108 more</strong>. An 18% flat rate over 24 months is really like paying about 31.5% a year on a reducing balance. That is why you should always ask which method the lender uses.</p>
+    <h2>What the law says in Tanzania</h2>
+    <p>Since May 2025 the Bank of Tanzania (Financial Consumer Protection) (Amendment) Regulations, GN No. 298, require lenders supervised by the Bank of Tanzania to calculate loan interest on a reducing balance. SACCOS are supervised by the Tanzania Cooperative Development Commission (TCDC), and community groups such as VICOBA by local councils, and some of these, as well as informal lenders, still quote flat rates. Before you sign, ask for the method, the monthly payment, all fees and the full repayment table in writing. Read more in our article <a href="/blog-flat-interest-bank-charges-tanzania.html">4 ways banks drain your money, and the rules that protect you</a>, and see how a loan fits your pay in <a href="/blog-personal-finance-plan-tanzania.html">a 5-step personal finance plan</a>. Need a schedule in another currency? Use our <a href="/amortization-calculator.html">loan amortization calculator</a>.</p>
+    <h2>Frequently asked questions</h2>
+    <div class="ck-faq">
+      <details><summary>What is the difference between flat rate and reducing balance?</summary><p>With a reducing balance, you pay interest only on the money you still owe, so the interest falls every month. With a flat rate, interest is charged on the full loan for the whole term. At the same quoted rate, a flat-rate loan always costs more when you repay over more than one month.</p></details>
+      <details><summary>How do I calculate my monthly loan payment?</summary><p>For a reducing-balance loan: payment = P × r ÷ (1 − (1 + r)^−n), where P is the loan, r the monthly rate and n the number of months. For TSh 5,000,000 at 18% a year over 24 months, r = 1.5% and the payment is about TSh 249,621.</p></details>
+      <details><summary>Are flat-rate loans allowed in Tanzania?</summary><p>The Bank of Tanzania Financial Consumer Protection (Amendment) Regulations 2025 (GN No. 298) require lenders supervised by the Bank of Tanzania to use the reducing balance method. SACCOS, community groups and informal lenders may still quote flat rates, so always ask which method is used.</p></details>
+      <details><summary>My lender quotes interest per month. What do I enter?</summary><p>Type the monthly rate and choose "Per month". For example, 5% a month for 6 months on TSh 500,000 at a flat rate is TSh 150,000 interest. The calculator converts it and shows the real yearly cost.</p></details>
+      <details><summary>Does this include loan fees and insurance?</summary><p>Only if you type them into the fees box. Fees such as processing charges and loan insurance are added to the total cost of the loan, not to the monthly payment. Ask your lender for a written list of every fee before you sign.</p></details>
+    </div>
+  </article>
+    </div>
+  </section>
+</main>
+<div id="footer-root"></div>
+<script src="/js/include.js"></script>
+<script src="/js/calc-kit.js"></script>
+<script src="/js/loan-calculator.js"></script>
+</body>
+</html>

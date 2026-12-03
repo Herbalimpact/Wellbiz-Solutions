@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PAYE Calculator Tanzania 2026/27: Net Salary After Tax and NSSF — Wellbiz Solutions</title>
+<meta name="description" content="Free Tanzania PAYE calculator for 2026/27. Enter your gross monthly salary to see NSSF, PAYE and your take-home pay, plus the full cost to the employer.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.wellbizsolutions.co.site/paye-calculator.html">
+<link rel="alternate" hreflang="en" href="https://www.wellbizsolutions.co.site/paye-calculator.html">
+<link rel="alternate" hreflang="sw" href="https://www.wellbizsolutions.co.site/paye-calculator-sw.html">
+<link rel="alternate" hreflang="x-default" href="https://www.wellbizsolutions.co.site/paye-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wellbiz Solutions">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Free PAYE Calculator Tanzania: What Is Your Take-Home Pay?">
+<meta property="og:description" content="Free Tanzania PAYE calculator for 2026/27. Enter your gross monthly salary to see NSSF, PAYE and your take-home pay, plus the full cost to the employer.">
+<meta property="og:url" content="https://www.wellbizsolutions.co.site/paye-calculator.html">
+<meta property="og:image" content="https://www.wellbizsolutions.co.site/assets/images/og-paye-calculator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.wellbizsolutions.co.site/assets/images/og-paye-calculator.jpg">
+<link rel="stylesheet" href="/css/calc-kit.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"WebApplication","name":"PAYE and Take-Home Pay Calculator (Tanzania)","url":"https://www.wellbizsolutions.co.site/paye-calculator.html","inLanguage":"en","applicationCategory":"FinanceApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free Tanzania PAYE calculator for 2026/27. Enter your gross monthly salary to see NSSF, PAYE and your take-home pay, plus the full cost to the employer.","publisher":{"@type":"Organization","name":"Wellbiz Solutions","url":"https://www.wellbizsolutions.co.site/"}},
+ {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is PAYE worked out before or after NSSF?","acceptedAnswer":{"@type":"Answer","text":"After. TRA says contributions to an approved pension fund such as NSSF or PSSSF are taken off your gross pay before PAYE is calculated. On a TSh 1,000,000 salary with 10% NSSF, PAYE is worked out on TSh 900,000."}},{"@type":"Question","name":"How much can I earn before I pay PAYE?","acceptedAnswer":{"@type":"Answer","text":"The first TSh 270,000 a month of taxed income is free of PAYE. With a 10% NSSF deduction, that means a gross salary of up to TSh 300,000 a month pays no PAYE."}},{"@type":"Question","name":"Who pays SDL and WCF?","acceptedAnswer":{"@type":"Answer","text":"The employer. SDL (3.5% of gross pay, only for employers with 10 or more employees) and WCF (0.5%) are paid on top of salaries. They are not taken from your pay."}},{"@type":"Question","name":"Why is my payslip different from this result?","acceptedAnswer":{"@type":"Answer","text":"Payslips can include taxable allowances or benefits, a different pension split, rounding, or other deductions such as loans and HESLB repayments. Enter your full taxable pay as the gross salary for the closest result, and ask your employer if the gap is large."}},{"@type":"Question","name":"Are these rates up to date?","acceptedAnswer":{"@type":"Answer","text":"Yes. The bands are the 2026/27 rates published by TRA, last checked on 1 December 2026. Tax rates can change in the Budget each June, and we re-check this page after every Budget."}}]}
+]}
+</script>
+<link rel="icon" href="/assets/images/logo.png">
+<link rel="stylesheet" href="/css/style.css">
+<style>.ck{--ck-accent:var(--maroon);--ck-accent-2:var(--maroon-bright);--ck-ink:var(--ink);--ck-soft:var(--paper-2);--ck-line:var(--line-on-paper);--ck-head:var(--display);--ck-body:var(--body);}.ck-lines li.ck-head{border-top:2px solid var(--ck-ink);margin-top:10px;padding-top:12px;}
+</style>
+</head>
+<body data-page="tools">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="header-root"></div>
+<main id="main">
+  <section class="page-hero on-ink">
+    <div class="wrap">
+      <div class="eyebrow">Free Tool</div>
+      <h1>PAYE and take-home pay calculator (Tanzania)</h1>
+      <p class="lede">Type your gross monthly salary and see your pension deduction, your PAYE and the money that actually reaches you. Uses the 2026/27 TRA bands.</p>
+    </div>
+  </section>
+  <section class="section-pad on-paper">
+    <div class="wrap">
+  <!-- ===== CALCULATOR (calc-kit v1) ===== -->
+  <div class="ck" id="calc">
+    <div class="ck-lang"><a href="/paye-calculator-sw.html" hreflang="sw" lang="sw">🇹🇿 Soma kwa Kiswahili</a></div>
+
+    <form class="ck-form" id="ck-form" novalidate>
+      <div class="ck-field"><label for="gross">Gross monthly salary (TSh)</label><span class="ck-hint">Your full salary before any deductions, including taxable allowances</span><input id="gross" inputmode="decimal" min="0" value="1,000,000" autocomplete="off"></div>
+      <div class="ck-field"><label for="pension">Your pension share</label><span class="ck-hint">Most private-sector jobs pay 10% to NSSF. Public servants usually pay 5% to PSSSF.</span>
+        <select id="pension">
+          <option value="0.10" selected>10%: NSSF (most private jobs)</option>
+          <option value="0.05">5%: PSSSF, or NSSF 15/5 split</option>
+          <option value="0">No pension deduction</option>
+        </select></div>
+      <div class="ck-toggle"><label><input type="checkbox" id="employer"> Also show the cost to the employer</label></div>
+      <div class="ck-field" id="er-box" hidden><label for="staff">How many employees does the employer have?</label><span class="ck-hint">SDL is only paid by employers with 10 or more employees</span><input id="staff" inputmode="numeric" min="0" value="10" autocomplete="off"></div>
+      <p class="ck-error" id="ck-error" role="alert"></p>
+      <div class="ck-btns">
+        <button class="ck-btn" type="submit">Calculate</button>
+        <button class="ck-btn ck-ghost" type="reset">Reset</button>
+      </div>
+    </form>
+
+    <div class="ck-result" id="ck-result" aria-live="polite" hidden>
+      <h2>Your take-home pay each month</h2>
+      <div class="ck-big" id="ck-big"></div>
+      <ul class="ck-lines" id="ck-lines"></ul>
+      <div class="ck-btns"><a class="ck-btn ck-wa" data-ck-share href="#">Share on WhatsApp</a></div>
+    </div>
+
+    <!-- "Email me my results": hidden until a Brevo form URL goes in data-ck-email-action (plan row 18) -->
+    <div class="ck-email" data-ck-email data-ck-email-action="" hidden>
+      <h3>Email me my results</h3>
+      <form method="post" target="_blank">
+        <input type="email" name="EMAIL" placeholder="Your email address" autocomplete="email" required>
+        <input type="hidden" name="RESULTS" value="">
+        <button class="ck-btn" type="submit">Send</button>
+      </form>
+      <p class="ck-email-msg" role="status"></p>
+      <small>We will also send you occasional free tips. Unsubscribe any time.</small>
+    </div>
+
+    <div class="ck-disclaimer">This calculator gives an estimate only, for a resident employee in Tanzania Mainland with one job. It is not tax, legal or financial advice. Your payslip may differ because of allowances, benefits or other deductions. Check final figures with TRA, NSSF or your employer.</div>
+
+    <div class="ck-product">
+      <h3>Want the whole money plan, not just the tax?</h3>
+      <p><strong>Take Control of Your Money</strong> is our practical guide for salaried Tanzanians: budgeting, emergency funds, debt, NSSF/PSSSF and retirement, PAYE, insurance and a 12-month action plan, with an Excel Personal Finance Planner and 10 Word tools.</p>
+      <p><a class="ck-btn" href="https://payhip.com/b/Peasp" target="_blank" rel="noopener">Get the guide on Payhip</a></p>
+    </div>
+
+    <div class="ck-sources">
+      <span class="ck-checked" data-ck-checked="2026-12-01"></span>
+      <ul>
+        <li><a href="https://tra.go.tz/page/income-tax-for-individuals" target="_blank" rel="noopener">TRA — Income tax for individuals (PAYE bands)</a></li>
+        <li><a href="https://tra.go.tz/page/Taxation-of-employment-income" target="_blank" rel="noopener">TRA — Pay As You Earn (pension taken off before PAYE)</a></li>
+        <li><a href="https://www.nssf.go.tz/pages/rate-of-contributions" target="_blank" rel="noopener">NSSF — Rate of contributions</a></li>
+        <li><a href="https://tra.go.tz/page/skills-development-levy-sdl" target="_blank" rel="noopener">TRA — Skills Development Levy (SDL)</a></li>
+        <li><a href="https://taxsummaries.pwc.com/tanzania/individual/other-taxes" target="_blank" rel="noopener">PwC Worldwide Tax Summaries — Tanzania: personal income tax and other taxes (reviewed 9 Sep 2026)</a></li>
+      </ul>
+    </div>
+  </div>
+  <!-- ===== /CALCULATOR ===== -->
+
+    </div>
+  </section>
+  <section class="section-pad on-paper" style="padding-top:0">
+    <div class="wrap">
+  <article class="ck-explainer">
+    <h2>How this PAYE calculator works</h2>
+    <p>PAYE (Pay As You Earn) is the income tax your employer takes from your salary every month and pays to the Tanzania Revenue Authority (TRA). The calculator follows the same three steps a payroll officer uses:</p>
+    <ol>
+      <li><strong>Take off your pension share.</strong> Most private-sector employees pay 10% of their salary to NSSF; public servants usually pay 5% to PSSSF. TRA says contributions to an approved pension fund are taken off gross pay before PAYE is worked out, so you pay no tax on that part.</li>
+      <li><strong>Work out PAYE on what is left</strong>, using the monthly bands below.</li>
+      <li><strong>Take-home pay</strong> = gross salary − pension share − PAYE.</li>
+    </ol>
+    <h3>Monthly PAYE bands, Tanzania Mainland, 2026/27</h3>
+    <div class="ck-table-wrap"><table>
+      <thead><tr><th>Monthly income that is taxed (TSh)</th><th>PAYE</th></tr></thead>
+      <tbody>
+        <tr><td>Up to 270,000</td><td>Nil</td></tr>
+        <tr><td>270,001 to 520,000</td><td>8% of the amount over 270,000</td></tr>
+        <tr><td>520,001 to 760,000</td><td>20,000 + 20% of the amount over 520,000</td></tr>
+        <tr><td>760,001 to 1,000,000</td><td>68,000 + 25% of the amount over 760,000</td></tr>
+        <tr><td>Over 1,000,000</td><td>128,000 + 30% of the amount over 1,000,000</td></tr>
+      </tbody>
+    </table></div>
+    <p>Only the part of your income inside each band is taxed at that band's rate. Moving into a higher band never makes your take-home pay smaller.</p>
+    <h2>Worked example: TSh 1,000,000 a month</h2>
+    <p>Amina works for a private company and earns TSh 1,000,000 a month. Her NSSF share is 10%, so TSh 100,000. That leaves TSh 900,000 to be taxed. This falls in the 25% band: PAYE = 68,000 + 25% × (900,000 − 760,000) = <strong>TSh 103,000</strong>. Her take-home pay is 1,000,000 − 100,000 − 103,000 = <strong>TSh 797,000</strong> a month, or about TSh 9.56 million a year.</p>
+    <h2>What the employer pays on top</h2>
+    <p>Tick “Also show the cost to the employer” to see the full cost of a job. On top of the gross salary the employer pays its own pension share (NSSF is 20% in total, so 10% when you pay 10%), the Skills Development Levy (SDL) of 3.5% if it has 10 or more employees, and 0.5% to the Workers Compensation Fund (WCF). For Amina's job, at a company with 12 staff, that is TSh 1,140,000 a month. These amounts are not taken from your salary.</p>
+    <h2>What this calculator leaves out</h2>
+    <p>It is built for a resident employee in Tanzania Mainland with one job. Zanzibar, second jobs and non-residents follow different rules. Deductions that are not tax, such as student loan (HESLB) repayments, salary loans, union fees or health insurance, come off after PAYE and are not shown. Tax bands can change in the national Budget each June, so we re-check them every year. If your salary seems to run out before month-end, read our <a href="/blog-personal-finance-plan-tanzania.html">5-step personal finance plan for Tanzanians</a>.</p>
+    <h2>Frequently asked questions</h2>
+    <div class="ck-faq">
+      <details><summary>Is PAYE worked out before or after NSSF?</summary><p>After. TRA says contributions to an approved pension fund such as NSSF or PSSSF are taken off your gross pay before PAYE is calculated. On a TSh 1,000,000 salary with 10% NSSF, PAYE is worked out on TSh 900,000.</p></details>
+      <details><summary>How much can I earn before I pay PAYE?</summary><p>The first TSh 270,000 a month of taxed income is free of PAYE. With a 10% NSSF deduction, that means a gross salary of up to TSh 300,000 a month pays no PAYE.</p></details>
+      <details><summary>Who pays SDL and WCF?</summary><p>The employer. SDL (3.5% of gross pay, only for employers with 10 or more employees) and WCF (0.5%) are paid on top of salaries. They are not taken from your pay.</p></details>
+      <details><summary>Why is my payslip different from this result?</summary><p>Payslips can include taxable allowances or benefits, a different pension split, rounding, or other deductions such as loans and HESLB repayments. Enter your full taxable pay as the gross salary for the closest result, and ask your employer if the gap is large.</p></details>
+      <details><summary>Are these rates up to date?</summary><p>Yes. The bands are the 2026/27 rates published by TRA, last checked on 1 December 2026. Tax rates can change in the Budget each June, and we re-check this page after every Budget.</p></details>
+    </div>
+  </article>
+    </div>
+  </section>
+</main>
+<div id="footer-root"></div>
+<script src="/js/include.js"></script>
+<script src="/js/calc-kit.js"></script>
+<script src="/js/paye-calculator.js"></script>
+</body>
+</html>

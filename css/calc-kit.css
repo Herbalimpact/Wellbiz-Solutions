@@ -1,0 +1,64 @@
+/* calc-kit.css — shared, mobile-first calculator layout (Wellbiz Solutions + Herbal Impact).
+   Each site maps its own colours/fonts onto the --ck-* tokens in the block at the top. */
+:root{
+  --ck-accent:#7C2B3B; --ck-accent-2:#9C3A4D; --ck-ink:#1C3A50; --ck-bg:#fffdf5; --ck-soft:#E3E5E7;
+  --ck-line:rgba(21,23,26,.13); --ck-note-bg:#fff7ef; --ck-note-line:#f0d9c4; --ck-ok:#0E9270;
+  --ck-head:'Fraunces',Georgia,serif; --ck-body:'Work Sans','Segoe UI',sans-serif; --ck-radius:6px;
+}
+.ck, .ck *{box-sizing:border-box;}
+.ck [hidden]{display:none !important;}
+.ck{max-width:860px;margin:0 auto;font-family:var(--ck-body);color:var(--ck-ink);}
+.ck img{max-width:100%;height:auto;}
+.ck-lang{display:flex;justify-content:flex-end;margin:0 0 14px;}
+.ck-lang a{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;padding:8px 14px;border:1px solid var(--ck-line);border-radius:999px;color:var(--ck-accent);text-decoration:none;background:#fff;min-height:40px;}
+.ck-lang a:hover{border-color:var(--ck-accent);}
+.ck-form{border:1px solid var(--ck-line);border-radius:var(--ck-radius);padding:18px 16px 6px;background:#fff;margin:0 0 20px;}
+.ck-field{margin-bottom:16px;min-width:0;}
+.ck-field label{display:block;font-weight:600;font-size:15px;margin-bottom:4px;}
+.ck-field .ck-hint{display:block;font-size:13px;opacity:.75;margin-bottom:6px;}
+.ck-field input,.ck-field select{width:100%;max-width:100%;padding:12px 13px;border:1px solid var(--ck-line);background:var(--ck-bg);color:var(--ck-ink);font:inherit;font-size:16px;border-radius:4px;min-height:46px;}
+.ck-field input[aria-invalid="true"]{border-color:#b42318;background:#fff5f5;}
+.ck-row{display:grid;grid-template-columns:1fr;gap:0 18px;}
+@media (min-width:600px){.ck-row{grid-template-columns:1fr 1fr;}}
+.ck-toggle{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;}
+.ck-toggle label{flex:1 1 140px;display:flex;align-items:center;gap:8px;padding:10px 12px;border:1px solid var(--ck-line);border-radius:4px;cursor:pointer;font-size:15px;min-height:44px;}
+.ck-toggle label{justify-content:flex-start;text-align:left;margin:0;font-weight:600;}
+.ck-toggle input{accent-color:var(--ck-accent);width:auto;min-width:0;flex:0 0 auto;margin:0;padding:0;min-height:0;border:0;box-shadow:none;}
+.ck-btns{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 14px;}
+.ck-btn{appearance:none;border:0;border-radius:4px;padding:12px 18px;font:inherit;font-weight:700;font-size:15px;cursor:pointer;min-height:46px;background:var(--ck-accent);color:#fff;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;}
+.ck-btn:hover{background:var(--ck-accent-2);}
+.ck-btn.ck-ghost{background:#fff;color:var(--ck-ink);border:1px solid var(--ck-line);}
+.ck-btn.ck-wa{background:#1fa855;}
+.ck-btn.ck-wa:hover{background:#178a45;}
+.ck-error{color:#b42318;font-size:14px;min-height:1em;margin:0 0 8px;}
+.ck-result{border:2px solid var(--ck-accent);border-radius:var(--ck-radius);padding:18px 16px 8px;margin:0 0 20px;background:#fff;}
+.ck-result h2{margin:0 0 4px;font-size:20px;font-family:var(--ck-head);}
+.ck-big{font-family:var(--ck-head);font-size:clamp(28px,8vw,42px);line-height:1.1;color:var(--ck-accent);margin:4px 0 10px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;}
+.ck-lines{list-style:none;padding:0;margin:0 0 12px;}
+.ck-lines li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px dashed var(--ck-line);font-size:15px;}
+.ck-lines li b{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap;}
+.ck-lines li.ck-total{font-weight:700;border-top:1px solid var(--ck-ink);}
+.ck-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 14px;max-width:100%;}
+.ck-table-wrap table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px;}
+.ck-table-wrap th,.ck-table-wrap td{padding:7px 8px;border-bottom:1px solid var(--ck-line);text-align:right;white-space:nowrap;}
+.ck-table-wrap th:first-child,.ck-table-wrap td:first-child{text-align:left;}
+.ck-email{border:1px solid var(--ck-note-line);background:var(--ck-note-bg);border-radius:var(--ck-radius);padding:16px;margin:0 0 20px;}
+.ck-email h3{margin:0 0 8px;font-size:17px;}
+.ck-email form{display:flex;flex-wrap:wrap;gap:8px;}
+.ck-email input[type="email"]{flex:1 1 200px;min-width:0;padding:12px;border:1px solid var(--ck-line);border-radius:4px;font:inherit;font-size:16px;min-height:46px;}
+.ck-email small{display:block;margin-top:8px;font-size:12.5px;opacity:.8;}
+.ck-email .ck-email-msg{font-size:14px;margin-top:6px;}
+.ck-disclaimer{border-left:4px solid var(--ck-accent);background:var(--ck-soft);padding:12px 14px;font-size:14px;border-radius:0 4px 4px 0;margin:0 0 16px;}
+.ck-sources{font-size:13.5px;margin:0 0 20px;overflow-wrap:anywhere;}
+.ck-sources ul{margin:6px 0 0;padding-left:18px;}
+.ck-sources .ck-checked{font-weight:600;}
+.ck-product{border:1px solid var(--ck-line);border-radius:var(--ck-radius);padding:16px;margin:0 0 24px;background:#fff;}
+.ck-product h3{margin:0 0 6px;font-size:17px;}
+.ck-explainer{max-width:760px;margin:0 auto;line-height:1.7;overflow-wrap:break-word;}
+.ck-explainer h2{font-family:var(--ck-head);}
+.ck-faq details{border-top:1px solid var(--ck-line);padding:12px 0;}
+.ck-faq summary{font-weight:700;cursor:pointer;}
+.ck-faq details p{margin:8px 0 0;}
+@media print{.ck-btns,.ck-email,.ck-lang{display:none;}}
+.ck-table-wrap caption,.ck-cap{caption-side:top;text-align:left;font-weight:700;padding:4px 0 8px;font-size:15px;}
+.ck-lines li.ck-note{flex-direction:column;gap:2px;}.ck-lines li.ck-note b{white-space:normal;text-align:left;}
