@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Break-Even and Startup Cost Calculator — Wellbiz Solutions</title>
+<meta name="description" content="Free break-even and startup cost calculator. List your startup costs, add fixed and variable costs, and see how many items you must sell each month and each day to cover your costs. Worked example and FAQs.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.wellbizsolutions.co.site/break-even-calculator.html">
+<link rel="alternate" hreflang="en" href="https://www.wellbizsolutions.co.site/break-even-calculator.html">
+<link rel="alternate" hreflang="sw" href="https://www.wellbizsolutions.co.site/break-even-calculator-sw.html">
+<link rel="alternate" hreflang="x-default" href="https://www.wellbizsolutions.co.site/break-even-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wellbiz Solutions">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Free Break-Even Calculator: How Much Must You Sell to Cover Your Costs?">
+<meta property="og:description" content="List your startup costs, add fixed and variable costs, and see how many items you must sell each month and each day to break even. Free, with a worked example.">
+<meta property="og:url" content="https://www.wellbizsolutions.co.site/break-even-calculator.html">
+<meta property="og:image" content="https://www.wellbizsolutions.co.site/assets/images/og-break-even-calculator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.wellbizsolutions.co.site/assets/images/og-break-even-calculator.jpg">
+<link rel="stylesheet" href="/css/calc-kit.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Break-Even and Startup Cost Calculator", "url": "https://www.wellbizsolutions.co.site/break-even-calculator.html", "inLanguage": "en", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free break-even and startup cost calculator. List your startup costs, add fixed and variable costs, and see how many items you must sell each month and each day to cover your costs.", "publisher": {"@type": "Organization", "name": "Wellbiz Solutions", "url": "https://www.wellbizsolutions.co.site/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a break-even point?", "acceptedAnswer": {"@type": "Answer", "text": "It is the number of items, or the amount of sales, at which your business makes neither profit nor loss. Below it you lose money every month; above it every extra item adds to your profit."}}, {"@type": "Question", "name": "What is the difference between fixed and variable costs?", "acceptedAnswer": {"@type": "Answer", "text": "Fixed costs stay the same whether you sell a lot or a little: rent, salaries, security, internet. Variable costs rise with every item you sell: stock, ingredients, packaging, transport per delivery."}}, {"@type": "Question", "name": "Should I include my own salary?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. If you need to take money home from the business each month, add it to your fixed costs. Otherwise the calculator will say you break even while you are still working for free."}}, {"@type": "Question", "name": "What if my selling price is lower than my variable cost?", "acceptedAnswer": {"@type": "Answer", "text": "Then every sale makes a loss and you can never break even, however much you sell. You must raise the price or lower the cost of each item first. The calculator warns you when this happens."}}, {"@type": "Question", "name": "How much money should I keep aside when I start?", "acceptedAnswer": {"@type": "Answer", "text": "New businesses usually take time to reach break-even. Many owners keep a few months of fixed costs in the bank, and the US Small Business Administration suggests adding a little extra, say 10%, for surprises. Choose numbers that fit your own plan."}}]}]}
+</script>
+<link rel="icon" href="/assets/images/logo.png">
+<link rel="stylesheet" href="/css/style.css">
+<style>.ck{--ck-accent:var(--maroon);--ck-accent-2:var(--maroon-bright);--ck-ink:var(--ink);--ck-soft:var(--paper-2);--ck-line:var(--line-on-paper);--ck-head:var(--display);--ck-body:var(--body);}
+#ck-note{background:var(--ck-note-bg);border:1px solid var(--ck-note-line);border-radius:4px;padding:10px 12px;margin:0 0 12px;font-weight:600;}
+.be-box{border:1px dashed var(--ck-line);border-radius:4px;padding:12px;margin:0 0 16px;}
+.be-box legend{font-weight:700;font-size:15px;padding:0 4px;}
+.be-box .ck-hint{display:block;font-size:13px;opacity:.75;margin:0 0 10px;}
+.be-item{display:grid;grid-template-columns:minmax(0,1fr) 44px;grid-template-areas:"name name" "amt del";gap:6px;margin-bottom:14px;}
+.be-name{grid-area:name;}.be-amt{grid-area:amt;}.be-del{grid-area:del;}
+@media (min-width:600px){.be-item{grid-template-columns:minmax(0,1fr) minmax(0,10em) 44px;grid-template-areas:"name amt del";margin-bottom:8px;}}
+.be-item input{width:100%;min-width:0;padding:10px;border:1px solid var(--ck-line);background:var(--ck-bg);color:var(--ck-ink);font:inherit;font-size:16px;border-radius:4px;min-height:44px;}
+.be-item input[aria-invalid="true"]{border-color:#b42318;background:#fff5f5;}
+.be-del{border:1px solid var(--ck-line);background:#fff;border-radius:4px;font-size:20px;line-height:1;cursor:pointer;min-height:44px;color:var(--ck-ink);}
+.ck-lines li span{min-width:0;}</style>
+</head>
+<body data-page="tools">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="header-root"></div>
+<main id="main">
+  <section class="page-hero on-ink">
+    <div class="wrap">
+      <div class="eyebrow">Free Tool</div>
+      <h1>Break-even and startup cost calculator</h1>
+      <p class="lede">Find out how much money you need to open, and how many items you must sell each month, and each day, before your business stops losing money.</p>
+    </div>
+  </section>
+  <section class="section-pad on-paper">
+    <div class="wrap">
+  <!-- ===== CALCULATOR (calc-kit v1) ===== -->
+  <div class="ck" id="calc">
+    <div class="ck-lang"><a href="/break-even-calculator-sw.html" hreflang="sw" lang="sw">🇹🇿 Soma kwa Kiswahili</a></div>
+
+    <form class="ck-form" id="ck-form" novalidate>
+      <fieldset class="be-box">
+        <legend>1. One-time startup costs (TSh)</legend>
+        <span class="ck-hint">Things you pay for once before you open: equipment, first stock, licences, deposit, sign. Add or remove lines.</span>
+        <div id="be-items">
+          <div class="be-item"><input class="be-name" aria-label="Cost 1: name" value="Blender and juice cups" autocomplete="off"><input class="be-amt" aria-label="Cost 1: amount, TSh" inputmode="decimal" min="0" value="350,000" autocomplete="off"><button type="button" class="be-del" aria-label="Remove">×</button></div>
+          <div class="be-item"><input class="be-name" aria-label="Cost 2: name" value="Fridge" autocomplete="off"><input class="be-amt" aria-label="Cost 2: amount, TSh" inputmode="decimal" min="0" value="900,000" autocomplete="off"><button type="button" class="be-del" aria-label="Remove">×</button></div>
+          <div class="be-item"><input class="be-name" aria-label="Cost 3: name" value="Stall, sign and rent deposit" autocomplete="off"><input class="be-amt" aria-label="Cost 3: amount, TSh" inputmode="decimal" min="0" value="400,000" autocomplete="off"><button type="button" class="be-del" aria-label="Remove">×</button></div>
+          <div class="be-item"><input class="be-name" aria-label="Cost 4: name" value="First stock of fruit and sugar" autocomplete="off"><input class="be-amt" aria-label="Cost 4: amount, TSh" inputmode="decimal" min="0" value="150,000" autocomplete="off"><button type="button" class="be-del" aria-label="Remove">×</button></div>
+          <div class="be-item"><input class="be-name" aria-label="Cost 5: name" value="Licence and registration" autocomplete="off"><input class="be-amt" aria-label="Cost 5: amount, TSh" inputmode="decimal" min="0" value="100,000" autocomplete="off"><button type="button" class="be-del" aria-label="Remove">×</button></div>
+        </div>
+        <button type="button" class="ck-btn ck-ghost" id="be-add">+ Add a cost</button>
+      </fieldset>
+      <div class="ck-row">
+        <div class="ck-field"><label for="cushion">Extra for surprises (%)</label><span class="ck-hint">Prices change and things get forgotten. 10% is a common choice</span><input id="cushion" inputmode="decimal" min="0" max="100" value="10" autocomplete="off"></div>
+        <div class="ck-field"><label for="reserve">Months of fixed costs to keep aside</label><span class="ck-hint">Money in the bank for rent and salaries while sales grow (0 to 24)</span><input id="reserve" inputmode="numeric" min="0" max="24" value="3" autocomplete="off"></div>
+        <div class="ck-field"><label for="fixed">Fixed costs per month (TSh)</label><span class="ck-hint">Rent, salaries (yours too), electricity, internet: costs that stay the same however much you sell</span><input id="fixed" inputmode="decimal" min="0" value="400,000" autocomplete="off"></div>
+        <div class="ck-field"><label for="price">Selling price per item (TSh)</label><span class="ck-hint">What the customer pays for one item, without VAT</span><input id="price" inputmode="decimal" min="0" value="1,000" autocomplete="off"></div>
+        <div class="ck-field"><label for="varcost">Variable cost per item (TSh)</label><span class="ck-hint">What one more item costs you: stock, ingredients, packaging</span><input id="varcost" inputmode="decimal" min="0" value="600" autocomplete="off"></div>
+        <div class="ck-field"><label for="expected">Items you expect to sell each month (optional)</label><span class="ck-hint">Shows your monthly profit and how fast you earn back your startup costs</span><input id="expected" inputmode="decimal" min="0" value="1,500" autocomplete="off"></div>
+        <div class="ck-field"><label for="days">Days you open each month</label><span class="ck-hint">For example 26 if you close on Sundays</span><input id="days" inputmode="numeric" min="1" max="31" value="26" autocomplete="off"></div>
+      </div>
+      <p class="ck-error" id="ck-error" role="alert"></p>
+      <div class="ck-btns">
+        <button class="ck-btn" type="submit">Calculate</button>
+        <button class="ck-btn ck-ghost" type="reset">Reset</button>
+      </div>
+    </form>
+
+    <div class="ck-result" id="ck-result" aria-live="polite" hidden>
+      <h2><span id="ck-big-label">Your result</span></h2>
+      <div class="ck-big" id="ck-big"></div>
+      <p id="ck-note" hidden></p>
+      <ul class="ck-lines" id="ck-lines"></ul>
+      <div class="ck-btns"><a class="ck-btn ck-wa" data-ck-share href="#">Share on WhatsApp</a></div>
+    </div>
+
+    <!-- "Email me my results": hidden until a Brevo form URL goes in data-ck-email-action (plan row 20) -->
+    <div class="ck-email" data-ck-email data-ck-email-action="" hidden>
+      <h3>Email me my results</h3>
+      <form method="post" target="_blank">
+        <input type="email" name="EMAIL" placeholder="Your email address" autocomplete="email" required>
+        <input type="hidden" name="RESULTS" value="">
+        <button class="ck-btn" type="submit">Send</button>
+      </form>
+      <p class="ck-email-msg" role="status"></p>
+      <small>We will also send you occasional free tips. Unsubscribe any time.</small>
+    </div>
+
+    <div class="ck-disclaimer">This calculator gives an estimate only, based on the numbers you enter. It is not tax, legal or financial advice. Real sales rarely come in evenly, so check your plan with an accountant or business adviser before you borrow or invest.</div>
+
+    <div class="ck-product">
+      <h3>Want help with your numbers?</h3>
+      <p>Talk to Wellbiz Solutions about your startup budget, break-even and business plan. Message us on WhatsApp at <strong>+255 655 281 131</strong> or call <strong>+255 754 281 131</strong>.</p>
+      <p><a class="ck-btn" href="https://wa.me/255655281131?text=Hello%20Wellbiz%2C%20I%20would%20like%20to%20book%20a%20consultation%20about%20my%20startup%20costs%20and%20break-even." target="_blank" rel="noopener">Book a consultation</a></p>
+      <p><strong>Write a Business Plan That Banks and Investors Take Seriously</strong>: our step-by-step guide with 9 ready-to-use tools, including an Excel Financial Planner that works out startup costs, break-even and cash flow for you.</p>
+      <p><a class="ck-btn ck-ghost" href="https://payhip.com/b/ed3NI" target="_blank" rel="noopener">Get the Business Plan kit on Payhip</a></p>
+    </div>
+
+    <div class="ck-sources">
+      <span class="ck-checked" data-ck-checked="2026-12-10"></span>
+      <ul>
+        <li><a href="https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars" target="_blank" rel="noopener">OpenStax, Principles of Managerial Accounting 3.2 — break-even in units = fixed costs ÷ contribution per unit; in sales = fixed costs ÷ contribution ratio</a></li>
+        <li><a href="https://www.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs" target="_blank" rel="noopener">US Small Business Administration — Calculate your startup costs (one-time and monthly costs; add a little extra, say 10%)</a></li>
+      </ul>
+    </div>
+  </div>
+  <!-- ===== /CALCULATOR ===== -->
+
+    </div>
+  </section>
+  <section class="section-pad on-paper" style="padding-top:0">
+    <div class="wrap">
+  <article class="ck-explainer">
+    <h2>How this calculator works</h2>
+    <p>Every business has two kinds of running costs. <strong>Fixed costs</strong> stay the same each month whether you sell a lot or a little: rent, salaries, electricity. <strong>Variable costs</strong> come with each item you sell: stock, ingredients, packaging. The money left from each sale after its variable cost is called the <strong>contribution</strong>. It is what pays your fixed costs.</p>
+    <ul>
+      <li>Contribution per item = selling price − variable cost per item.</li>
+      <li>Break-even items per month = fixed costs ÷ contribution per item (rounded up).</li>
+      <li>Break-even sales per month = fixed costs ÷ (contribution ÷ selling price).</li>
+      <li>Money needed to start = one-time costs + extra for surprises + the months of fixed costs you keep aside.</li>
+    </ul>
+    <h2>Worked example: Neema's juice stall</h2>
+    <p>Neema plans a fresh juice stall. Her one-time costs are a blender and cups (TSh 350,000), a fridge (TSh 900,000), the stall, sign and rent deposit (TSh 400,000), first stock (TSh 150,000) and a licence (TSh 100,000): <strong>TSh 1,900,000</strong>. She adds 10% for surprises (TSh 190,000) and keeps 3 months of fixed costs aside (TSh 1,200,000), so she needs <strong>TSh 3,290,000</strong> to start safely.</p>
+    <p>Her fixed costs are TSh 400,000 a month: rent, a helper and electricity. A cup sells for TSh 1,000 and the fruit, sugar and cup cost TSh 600, so each cup leaves TSh 400. She must sell 400,000 ÷ 400 = <strong>1,000 cups a month</strong> (TSh 1,000,000 in sales) to break even. Open 26 days, that is about <strong>39 cups a day</strong>. If she sells 1,500 cups a month, she makes TSh 200,000 profit, her sales can fall by a third before she makes a loss, and she earns back her TSh 2,090,000 of startup spending in about 10.5 months.</p>
+    <h2>Three ways to reach break-even sooner</h2>
+    <p>Raise the price a little, cut the variable cost per item (buy in bulk, waste less), or lower fixed costs (a smaller place, fewer staff at first). Before you borrow money, read <a href="/blog-7-numbers-banks-check-business-plan.html">the 7 numbers a bank checks in your business plan</a> and <a href="/blog-why-businesses-fail-before-5-years.html">why most businesses die before their 5th birthday</a>.</p>
+    <h2>Frequently asked questions</h2>
+    <div class="ck-faq">
+      <details><summary>What is a break-even point?</summary><p>It is the number of items, or the amount of sales, at which your business makes neither profit nor loss. Below it you lose money every month; above it every extra item adds to your profit.</p></details>
+      <details><summary>What is the difference between fixed and variable costs?</summary><p>Fixed costs stay the same whether you sell a lot or a little: rent, salaries, security, internet. Variable costs rise with every item you sell: stock, ingredients, packaging, transport per delivery.</p></details>
+      <details><summary>Should I include my own salary?</summary><p>Yes. If you need to take money home from the business each month, add it to your fixed costs. Otherwise the calculator will say you break even while you are still working for free.</p></details>
+      <details><summary>What if my selling price is lower than my variable cost?</summary><p>Then every sale makes a loss and you can never break even, however much you sell. You must raise the price or lower the cost of each item first. The calculator warns you when this happens.</p></details>
+      <details><summary>How much money should I keep aside when I start?</summary><p>New businesses usually take time to reach break-even. Many owners keep a few months of fixed costs in the bank, and the US Small Business Administration suggests adding a little extra, say 10%, for surprises. Choose numbers that fit your own plan.</p></details>
+    </div>
+    <p>Other free calculators: <a href="/profit-margin-calculator.html">profit margin calculator</a> · <a href="/loan-calculator.html">loan repayment calculator</a> · <a href="/vat-calculator.html">VAT calculator</a> · <a href="/tools.html">all tools</a></p>
+  </article>
+    </div>
+  </section>
+</main>
+<div id="footer-root"></div>
+<script src="/js/include.js"></script>
+<script src="/js/calc-kit.js"></script>
+<script src="/js/break-even-calculator.js"></script>
+</body>
+</html>
