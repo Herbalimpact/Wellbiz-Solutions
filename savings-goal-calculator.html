@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Savings Goal Calculator: How Much to Save Each Month</title>
+<meta name="description" content="Free savings goal calculator. Enter your goal, what you have saved and the date you need the money, and see how much to save each month, each week and each day. Optional interest. Worked example and FAQs.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.wellbizsolutions.co.site/savings-goal-calculator.html">
+<link rel="alternate" hreflang="en" href="https://www.wellbizsolutions.co.site/savings-goal-calculator.html">
+<link rel="alternate" hreflang="sw" href="https://www.wellbizsolutions.co.site/savings-goal-calculator-sw.html">
+<link rel="alternate" hreflang="x-default" href="https://www.wellbizsolutions.co.site/savings-goal-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wellbiz Solutions">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Free Savings Goal Calculator: How Much Should You Save Each Month?">
+<meta property="og:description" content="Enter a savings goal and a date and see how much to put aside each month, each week and each day. Optional interest, worked example, English and Kiswahili.">
+<meta property="og:url" content="https://www.wellbizsolutions.co.site/savings-goal-calculator.html">
+<meta property="og:image" content="https://www.wellbizsolutions.co.site/assets/images/og-savings-goal-calculator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.wellbizsolutions.co.site/assets/images/og-savings-goal-calculator.jpg">
+<link rel="stylesheet" href="/css/calc-kit.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Savings Goal Calculator", "url": "https://www.wellbizsolutions.co.site/savings-goal-calculator.html", "inLanguage": "en", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free savings goal calculator. Enter your goal, what you have saved and the date you need the money, and see how much to save each month, each week and each day. Optional interest. Worked example and FAQs.", "publisher": {"@type": "Organization", "name": "Wellbiz Solutions", "url": "https://www.wellbizsolutions.co.site/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much should I save each month?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your goal and your date. Divide what you still need by the months you have left. Many people also aim to keep some savings for emergencies, so start with an amount you can keep up every month."}}, {"@type": "Question", "name": "Is it better to save weekly or monthly?", "acceptedAnswer": {"@type": "Answer", "text": "Choose what matches how you are paid. If you earn daily or weekly, as many traders do, saving a small amount each week is often easier than finding one big amount at the end of the month."}}, {"@type": "Question", "name": "Should I include interest?", "acceptedAnswer": {"@type": "Answer", "text": "Only if your savings really earn interest, for example in a savings account, a fixed deposit or a fund. Use the rate after fees and tax. In Tanzania, TRA takes a 10% withholding tax on interest paid to residents. If your money sits in a money box, M-Pesa or at home, leave the interest at 0."}}, {"@type": "Question", "name": "What if the amount is too high for me?", "acceptedAnswer": {"@type": "Answer", "text": "You have three choices: move the date later, lower the goal, or find extra money by cutting a cost or earning a little more. Try different dates in the calculator to see what fits."}}, {"@type": "Question", "name": "Can I use this calculator to teach my children about saving?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Let your child pick something they want, then work out together how much they need to put aside each week from their pocket money. It turns saving into a clear, reachable target."}}]}]}
+</script>
+<link rel="icon" href="/assets/images/logo.png">
+<link rel="stylesheet" href="/css/style.css">
+<style>.ck{--ck-accent:var(--maroon);--ck-accent-2:var(--maroon-bright);--ck-ink:var(--ink);--ck-soft:var(--paper-2);--ck-line:var(--line-on-paper);--ck-head:var(--display);--ck-body:var(--body);}
+#ck-note{background:var(--ck-note-bg);border:1px solid var(--ck-note-line);border-radius:4px;padding:10px 12px;margin:0 0 12px;font-weight:600;}
+.ck-lines li span{min-width:0;}
+.ck input[type="date"]{min-height:44px;max-width:100%;}</style>
+</head>
+<body data-page="tools">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="header-root"></div>
+<main id="main">
+  <section class="page-hero on-ink">
+    <div class="wrap">
+      <div class="eyebrow">Free Tool</div>
+      <h1>Savings goal calculator</h1>
+      <p class="lede">Pick a goal and a date. See how much you need to put aside each month, each week and each day to get there on time.</p>
+    </div>
+  </section>
+  <section class="section-pad on-paper">
+    <div class="wrap">
+  <!-- ===== CALCULATOR (calc-kit v1) ===== -->
+  <div class="ck" id="calc">
+    <div class="ck-lang"><a href="/savings-goal-calculator-sw.html" hreflang="sw" lang="sw">🇹🇿 Soma kwa Kiswahili</a></div>
+
+    <form class="ck-form" id="ck-form" novalidate>
+      <div class="ck-row">
+        <div class="ck-field"><label for="goal">Your savings goal (TSh)</label><span class="ck-hint">How much you need in total: school fees, a phone, rent deposit, stock for your business</span><input id="goal" inputmode="decimal" min="0" value="1,800,000" autocomplete="off"></div>
+        <div class="ck-field"><label for="saved">Already saved (TSh, optional)</label><span class="ck-hint">Money you have already put aside for this goal</span><input id="saved" inputmode="decimal" min="0" value="300,000" autocomplete="off"></div>
+        <div class="ck-field"><label for="target-date">Date you need the money</label><span class="ck-hint">At least one week from today</span><input id="target-date" type="date" autocomplete="off"></div>
+        <div class="ck-field"><label for="rate">Interest a year (%, optional)</label><span class="ck-hint">Only if your savings earn interest. Use the rate after tax and fees. Leave 0 for a money box, M-Pesa or a box at home</span><input id="rate" inputmode="decimal" min="0" max="50" value="0" autocomplete="off"></div>
+      </div>
+      <p class="ck-error" id="ck-error" role="alert"></p>
+      <div class="ck-btns">
+        <button class="ck-btn" type="submit">Calculate</button>
+        <button class="ck-btn ck-ghost" type="reset">Reset</button>
+      </div>
+    </form>
+
+    <div class="ck-result" id="ck-result" aria-live="polite" hidden>
+      <h2><span id="ck-big-label">Your result</span></h2>
+      <div class="ck-big" id="ck-big"></div>
+      <p id="ck-note" hidden></p>
+      <ul class="ck-lines" id="ck-lines"></ul>
+      <div class="ck-btns"><a class="ck-btn ck-wa" data-ck-share href="#">Share on WhatsApp</a></div>
+    </div>
+
+    <!-- "Email me my results": hidden until a Brevo form URL goes in data-ck-email-action (plan row 20) -->
+    <div class="ck-email" data-ck-email data-ck-email-action="" hidden>
+      <h3>Email me my results</h3>
+      <form method="post" target="_blank">
+        <input type="email" name="EMAIL" placeholder="Your email address" autocomplete="email" required>
+        <input type="hidden" name="RESULTS" value="">
+        <button class="ck-btn" type="submit">Send</button>
+      </form>
+      <p class="ck-email-msg" role="status"></p>
+      <small>We will also send you occasional free tips. Unsubscribe any time.</small>
+    </div>
+
+    <div class="ck-disclaimer">This calculator gives an estimate only, based on the numbers you enter. It is not financial advice. Interest rates can change and are not guaranteed, so check the real rate, fees and tax with your bank, SACCO or fund before you decide.</div>
+
+    <div class="ck-product">
+      <h3>Want a full plan for your money?</h3>
+      <p><strong>Take Control of Your Money: Personal Finance Guide for Tanzanians</strong>: a step-by-step guide with 11 ready-to-use tools for budgeting, saving, debt and goals.</p>
+      <p><a class="ck-btn" href="https://payhip.com/b/Peasp" target="_blank" rel="noopener">Get the Personal Finance guide on Payhip</a></p>
+      <p>Teaching your children to save? <strong>Money Smart Kids</strong> is our parent's financial literacy bundle for ages 5 to 17.</p>
+      <p><a class="ck-btn ck-ghost" href="https://payhip.com/b/AUg6P" target="_blank" rel="noopener">See Money Smart Kids on Payhip</a></p>
+      <p>Questions? WhatsApp <strong>+255 655 281 131</strong> or call <strong>+255 754 281 131</strong>.</p>
+    </div>
+
+    <div class="ck-sources">
+      <span class="ck-checked" data-ck-checked="2026-12-14"></span>
+      <ul>
+        <li><a href="https://openstax.org/books/principles-finance-2e/pages/8-2-annuities" target="_blank" rel="noopener">OpenStax, Principles of Finance 2e, 8.2 Annuities — future value of regular savings: FV = payment × ((1 + i)<sup>n</sup> − 1) ÷ i</a></li>
+        <li><a href="https://www.tra.go.tz/page/withholding-tax" target="_blank" rel="noopener">TRA — Withholding tax (interest: 10% for residents)</a></li>
+      </ul>
+    </div>
+  </div>
+  <!-- ===== /CALCULATOR ===== -->
+
+    </div>
+  </section>
+  <section class="section-pad on-paper" style="padding-top:0">
+    <div class="wrap">
+  <article class="ck-explainer">
+    <h2>How this calculator works</h2>
+    <p>A savings goal has three parts: <strong>how much</strong> you need, <strong>how much</strong> you already have, and <strong>when</strong> you need it. The calculator counts the whole months and whole weeks between today and your date, then shares out the amount still to save.</p>
+    <ul>
+      <li>With no interest: amount each month = (goal − already saved) ÷ number of months. The weekly amount works the same way with weeks.</li>
+      <li>With interest: your deposits also earn interest, so you can save a little less. The calculator uses the standard formula for regular savings (an annuity): future value = deposit × ((1 + i)<sup>n</sup> − 1) ÷ i, where i is the yearly rate ÷ 12 (or ÷ 52 for weeks) and n is the number of deposits. It assumes you save at the end of each month or week.</li>
+      <li>The daily figure is a simple guide: the amount still to save ÷ the days left, without interest.</li>
+    </ul>
+    <h2>Worked example: school fees in a year</h2>
+    <p>Baraka needs <strong>TSh 1,800,000</strong> for his daughter's school fees in 12 months. He has already saved TSh 300,000, so he still needs TSh 1,500,000. With no interest, that is 1,500,000 ÷ 12 = <strong>TSh 125,000 a month</strong>, or about TSh 28,846 a week (52 weeks), or about TSh 4,110 a day.</p>
+    <p>If he keeps the money in an account that pays 6% a year after tax, his TSh 300,000 grows to about TSh 318,503 and his deposits earn interest too. He then needs about <strong>TSh 120,100 a month</strong>: TSh 1,741,196 of his own money and TSh 58,804 of interest.</p>
+    <h2>Tips that make a goal easier to reach</h2>
+    <p>Save on the day your money comes in, and keep goal money apart from spending money. Read <a href="/blog-personal-finance-plan-tanzania.html">why your salary runs out before month-end</a>, try the <a href="/blog-30-day-money-reset.html">30-day money reset</a>, and see <a href="/blog-teach-kids-about-money.html">how to teach kids about money</a>.</p>
+    <h2>Frequently asked questions</h2>
+    <div class="ck-faq">
+      <details><summary>How much should I save each month?</summary><p>It depends on your goal and your date. Divide what you still need by the months you have left. Many people also aim to keep some savings for emergencies, so start with an amount you can keep up every month.</p></details>
+      <details><summary>Is it better to save weekly or monthly?</summary><p>Choose what matches how you are paid. If you earn daily or weekly, as many traders do, saving a small amount each week is often easier than finding one big amount at the end of the month.</p></details>
+      <details><summary>Should I include interest?</summary><p>Only if your savings really earn interest, for example in a savings account, a fixed deposit or a fund. Use the rate after fees and tax. In Tanzania, TRA takes a 10% withholding tax on interest paid to residents. If your money sits in a money box, M-Pesa or at home, leave the interest at 0.</p></details>
+      <details><summary>What if the amount is too high for me?</summary><p>You have three choices: move the date later, lower the goal, or find extra money by cutting a cost or earning a little more. Try different dates in the calculator to see what fits.</p></details>
+      <details><summary>Can I use this calculator to teach my children about saving?</summary><p>Yes. Let your child pick something they want, then work out together how much they need to put aside each week from their pocket money. It turns saving into a clear, reachable target.</p></details>
+    </div>
+    <p>Other free calculators: <a href="/loan-calculator.html">loan repayment calculator</a> · <a href="/paye-calculator.html">PAYE and take-home pay calculator</a> · <a href="/break-even-calculator.html">break-even calculator</a> · <a href="/tools.html">all tools</a></p>
+  </article>
+    </div>
+  </section>
+</main>
+<div id="footer-root"></div>
+<script src="/js/include.js"></script>
+<script src="/js/calc-kit.js"></script>
+<script src="/js/savings-goal-calculator.js"></script>
+</body>
+</html>
