@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rent-to-Own Calculator: How Long Until You Own the House?</title>
+<meta name="description" content="Free rent-to-own calculator. Enter the house value, the full rent and what you can pay each month. See how many months until you own the house, the total rent, and a first-year table.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.wellbizsolutions.co.site/rent-to-own-calculator.html">
+<link rel="alternate" hreflang="en" href="https://www.wellbizsolutions.co.site/rent-to-own-calculator.html">
+<link rel="alternate" hreflang="sw" href="https://www.wellbizsolutions.co.site/rent-to-own-calculator-sw.html">
+<link rel="alternate" hreflang="x-default" href="https://www.wellbizsolutions.co.site/rent-to-own-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wellbiz Solutions">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Free Rent-to-Own Calculator: When Will the House Be Yours?">
+<meta property="og:description" content="Enter the house value, the rent and your monthly payment. See the months to own 100%, total rent paid and your first year, month by month.">
+<meta property="og:url" content="https://www.wellbizsolutions.co.site/rent-to-own-calculator.html">
+<meta property="og:image" content="https://www.wellbizsolutions.co.site/assets/images/og-rent-to-own-calculator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.wellbizsolutions.co.site/assets/images/og-rent-to-own-calculator.jpg">
+<link rel="stylesheet" href="/css/calc-kit.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Rent-to-Own Calculator", "url": "https://www.wellbizsolutions.co.site/rent-to-own-calculator.html", "inLanguage": "en", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free rent-to-own calculator. Enter the house value, the full rent and what you can pay each month. See how many months until you own the house, the total rent, and a first-year table.", "publisher": {"@type": "Organization", "name": "Wellbiz Solutions", "url": "https://www.wellbizsolutions.co.site/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does rent-to-own work?", "acceptedAnswer": {"@type": "Answer", "text": "In the plan used here, you pay rent only on the part of the house you do not own yet, plus an extra amount that buys a share of it. As your share grows, the rent falls. At 100% the house is yours and the rent stops."}}, {"@type": "Question", "name": "How long does it take to own the house?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the house value, the rent and how much you pay each month. A TSh 60 million house with a full rent of TSh 400,000 takes 10 years with TSh 500,000 extra a month, or about 7 years and 5 months if you keep paying TSh 900,000 in total."}}, {"@type": "Question", "name": "Why must my payment be higher than the full rent?", "acceptedAnswer": {"@type": "Answer", "text": "The rent only pays for living in the house. Only the money above the rent buys a share. If you pay just the rent, your share never grows."}}, {"@type": "Question", "name": "Is this the same as rent-to-own in other countries?", "acceptedAnswer": {"@type": "Answer", "text": "Not always. In some countries rent-to-own means a lease with the option to buy later, often with a bank loan at the end. Here you buy the house in small pieces, directly from the landlord. Read your own contract carefully."}}, {"@type": "Question", "name": "What if the house price or the rent goes up?", "acceptedAnswer": {"@type": "Answer", "text": "This basic calculator keeps both the same for the whole plan. If your agreement lets them rise, it will usually take longer and cost more, so agree on this in writing before you start."}}]}]}
+</script>
+<link rel="icon" href="/assets/images/logo.png">
+<link rel="stylesheet" href="/css/style.css">
+<style>.ck{--ck-accent:var(--maroon);--ck-accent-2:var(--maroon-bright);--ck-ink:var(--ink);--ck-soft:var(--paper-2);--ck-line:var(--line-on-paper);--ck-head:var(--display);--ck-body:var(--body);}
+#ck-note{background:var(--ck-note-bg);border:1px solid var(--ck-note-line);border-radius:4px;padding:10px 12px;margin:0 0 12px;font-weight:600;}
+.ck-lines li span{min-width:0;}</style>
+</head>
+<body data-page="tools">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="header-root"></div>
+<main id="main">
+  <section class="page-hero on-ink">
+    <div class="wrap">
+      <div class="eyebrow">Free Tool</div>
+      <h1>Rent-to-own calculator</h1>
+      <p class="lede">Buy a house bit by bit while you rent it. See how many months it takes until the house is yours, and how the rent falls along the way.</p>
+    </div>
+  </section>
+  <section class="section-pad on-paper">
+    <div class="wrap">
+  <!-- ===== CALCULATOR (calc-kit v1) ===== -->
+  <div class="ck" id="calc">
+    <div class="ck-lang"><a href="/rent-to-own-calculator-sw.html" hreflang="sw" lang="sw">🇹🇿 Soma kwa Kiswahili</a></div>
+
+    <form class="ck-form" id="ck-form" novalidate>
+      <div class="ck-toggle" role="radiogroup" aria-label="How will you pay?">
+        <label><input type="radio" name="mode" value="extra" checked> The extra payment stays the same</label>
+        <label><input type="radio" name="mode" value="total"> The total payment stays the same</label>
+      </div>
+      <div class="ck-row">
+        <div class="ck-field"><label for="value">House value (TSh)</label><span class="ck-hint">The price you and the landlord agree on</span><input id="value" inputmode="decimal" min="0" value="60,000,000" autocomplete="off"></div>
+        <div class="ck-field"><label for="rent">Full rent a month (TSh)</label><span class="ck-hint">The normal rent for the whole house</span><input id="rent" inputmode="decimal" min="0" value="400,000" autocomplete="off"></div>
+        <div class="ck-field" id="f-extra"><label for="extra">Extra payment a month (TSh)</label><span class="ck-hint">Paid on top of the rent. This part buys your share of the house</span><input id="extra" inputmode="decimal" min="0" value="500,000" autocomplete="off"></div>
+        <div class="ck-field" id="f-total" hidden><label for="total">Total payment a month (TSh)</label><span class="ck-hint">Rent and extra together. It must be more than the full rent</span><input id="total" inputmode="decimal" min="0" value="900,000" autocomplete="off"></div>
+      </div>
+      <p class="ck-error" id="ck-error" role="alert"></p>
+      <div class="ck-btns">
+        <button class="ck-btn" type="submit">Calculate</button>
+        <button class="ck-btn ck-ghost" type="reset">Reset</button>
+      </div>
+    </form>
+
+    <div class="ck-result" id="ck-result" aria-live="polite" hidden>
+      <h2><span id="ck-big-label">Your result</span></h2>
+      <div class="ck-big" id="ck-big"></div>
+      <p id="ck-note" hidden></p>
+      <ul class="ck-lines" id="ck-lines"></ul>
+      <div class="ck-table-wrap" id="ck-table" tabindex="0"></div>
+      <div class="ck-btns"><a class="ck-btn ck-wa" data-ck-share href="#">Share on WhatsApp</a></div>
+    </div>
+
+    <!-- "Email me my results": hidden until a Brevo form URL goes in data-ck-email-action (plan row 20) -->
+    <div class="ck-email" data-ck-email data-ck-email-action="" hidden>
+      <h3>Email me my results</h3>
+      <form method="post" target="_blank">
+        <input type="email" name="EMAIL" placeholder="Your email address" autocomplete="email" required>
+        <input type="hidden" name="RESULTS" value="">
+        <button class="ck-btn" type="submit">Send</button>
+      </form>
+      <p class="ck-email-msg" role="status"></p>
+      <small>We will also send you occasional free tips. Unsubscribe any time.</small>
+    </div>
+
+    <div class="ck-disclaimer">This calculator gives an estimate only, based on the numbers you enter. It assumes the house price and the full rent do not change, and it leaves out repairs, insurance, taxes and transfer fees. It is not legal, tax or financial advice. Have a lawyer write the agreement before you pay anything.</div>
+
+    <div class="ck-product">
+      <h3>Want to understand the whole deal first?</h3>
+      <p>Read <strong>Stop Paying Rent Forever</strong>, our full guide to rent-to-own: the landlord's side, 7 things to agree in writing and 5 mistakes to avoid.</p>
+      <p><a class="ck-btn" href="/blog-rent-to-own-house-buy-bit-by-bit.html">Read the rent-to-own guide</a></p>
+      <p>Need help planning a rent-to-own deal? WhatsApp <strong>+255 655 281 131</strong> or call <strong>+255 754 281 131</strong>.</p>
+    </div>
+
+    <div class="ck-sources">
+      <span class="ck-checked" data-ck-checked="2026-12-16"></span>
+      <ul>
+        <li><a href="https://www.gov.uk/shared-ownership-scheme/buying-more-shares-staircasing" target="_blank" rel="noopener">GOV.UK — Shared ownership: when you buy more shares, your rent goes down</a></li>
+        <li><a href="https://www.gov.uk/hmrc-internal-manuals/vat-finance-manual/vatfin8400" target="_blank" rel="noopener">HMRC (UK) — Diminishing musharaka: the rent falls as the bank’s share of the property falls</a></li>
+      </ul>
+    </div>
+  </div>
+  <!-- ===== /CALCULATOR ===== -->
+
+    </div>
+  </section>
+  <section class="section-pad on-paper" style="padding-top:0">
+    <div class="wrap">
+  <article class="ck-explainer">
+    <h2>How this calculator works</h2>
+    <p>In this kind of rent-to-own deal, you pay two things every month: <strong>rent</strong> on the part of the house you do not own yet, and an <strong>extra payment</strong> that buys a small share of the house. Next month you own a little more, so the rent is a little lower. When you own 100%, the rent is zero.</p>
+    <p>One rule does all the work: <strong>rent this month = full rent × the part of the house you do not own yet</strong>.</p>
+    <ul>
+      <li><strong>The extra payment stays the same:</strong> the rent falls, so your total payment gets smaller every month. This suits you if your income may not grow.</li>
+      <li><strong>The total payment stays the same:</strong> as the rent falls, more of your money goes into buying the house. You finish sooner and pay less rent.</li>
+    </ul>
+    <p>The last payment is usually smaller, because it only covers what is left. The labels say TSh, but the maths works in any currency.</p>
+    <h2>Worked example: a TSh 60 million house</h2>
+    <p>Baraka and his landlord agree that a house is worth <strong>TSh 60,000,000</strong>. The full rent is TSh 400,000 a month. Baraka can pay TSh 500,000 extra, so his first month costs TSh 900,000. That first TSh 500,000 buys 0.83% of the house, so in month 2 his rent is TSh 396,667.</p>
+    <ul>
+      <li><strong>If the extra stays at TSh 500,000:</strong> he owns the house after <strong>120 months (10 years)</strong> and pays TSh 24,200,000 in rent.</li>
+      <li><strong>If the total stays at TSh 900,000:</strong> he owns it after <strong>89 months (7 years 5 months)</strong> and pays about TSh 19,616,154 in rent.</li>
+    </ul>
+    <p>Keeping the total the same gets him there 31 months sooner and saves about TSh 4.6 million in rent.</p>
+    <h2>Before you sign</h2>
+    <p>Check at the land registry that the landlord really owns the house. Then agree in writing on the price, who pays for repairs, what happens if you pay late or leave early, and when the title deed moves to you. Compare the plan with a bank loan on our <a href="/loan-calculator.html">loan repayment calculator</a>, and use the <a href="/savings-goal-calculator.html">savings goal calculator</a> if you want to save first.</p>
+    <h2>Frequently asked questions</h2>
+    <div class="ck-faq">
+      <details><summary>How does rent-to-own work?</summary><p>In the plan used here, you pay rent only on the part of the house you do not own yet, plus an extra amount that buys a share of it. As your share grows, the rent falls. At 100% the house is yours and the rent stops.</p></details>
+      <details><summary>How long does it take to own the house?</summary><p>It depends on the house value, the rent and how much you pay each month. A TSh 60 million house with a full rent of TSh 400,000 takes 10 years with TSh 500,000 extra a month, or about 7 years and 5 months if you keep paying TSh 900,000 in total.</p></details>
+      <details><summary>Why must my payment be higher than the full rent?</summary><p>The rent only pays for living in the house. Only the money above the rent buys a share. If you pay just the rent, your share never grows.</p></details>
+      <details><summary>Is this the same as rent-to-own in other countries?</summary><p>Not always. In some countries rent-to-own means a lease with the option to buy later, often with a bank loan at the end. Here you buy the house in small pieces, directly from the landlord. Read your own contract carefully.</p></details>
+      <details><summary>What if the house price or the rent goes up?</summary><p>This basic calculator keeps both the same for the whole plan. If your agreement lets them rise, it will usually take longer and cost more, so agree on this in writing before you start.</p></details>
+    </div>
+    <p>Other free calculators: <a href="/loan-calculator.html">loan repayment calculator</a> · <a href="/savings-goal-calculator.html">savings goal calculator</a> · <a href="/paye-calculator.html">PAYE and take-home pay calculator</a> · <a href="/tools.html">all tools</a></p>
+  </article>
+    </div>
+  </section>
+</main>
+<div id="footer-root"></div>
+<script src="/js/include.js"></script>
+<script src="/js/calc-kit.js"></script>
+<script src="/js/rent-to-own-calculator.js"></script>
+</body>
+</html>
