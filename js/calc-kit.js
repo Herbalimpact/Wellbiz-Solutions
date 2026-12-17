@@ -148,7 +148,7 @@
       emailNote: 'Tutakutumia pia ushauri wa bure mara kwa mara. Unaweza kujiondoa wakati wowote.',
       emailOk: 'Asante! Angalia barua pepe yako.',
       emailBad: 'Tafadhali andika barua pepe sahihi.',
-      moneyDisclaimer: 'Kikokotoo hiki kinakupa makadirio tu. Si ushauri wa kodi, wa kisheria wala wa fedha. Hakikisha hesabu za mwisho na TRA, NSSF, mwajiri wako au anayekukopesha.',
+      moneyDisclaimer: 'Kikokotoo (calculator) hiki kinakupa makadirio tu. Si ushauri wa kodi, wa kisheria wala wa fedha. Hakikisha hesabu za mwisho na TRA, NSSF, mwajiri wako au anayekukopesha.',
       healthDisclaimer: 'Zana hii inatoa taarifa za jumla tu. Si kipimo cha ugonjwa na haichukui nafasi ya daktari. Kama una wasiwasi kuhusu afya yako, muone mtaalamu wa afya.',
       fixErrors: 'Tafadhali angalia visanduku vilivyowekewa alama.'
     }
