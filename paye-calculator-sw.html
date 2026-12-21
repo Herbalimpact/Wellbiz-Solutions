@@ -72,16 +72,16 @@
       <div class="ck-btns"><a class="ck-btn ck-wa" data-ck-share href="#">Tuma kwa WhatsApp</a></div>
     </div>
 
-    <!-- "Email me my results": hidden until a Brevo form URL goes in data-ck-email-action (plan row 18) -->
-    <div class="ck-email" data-ck-email data-ck-email-action="" hidden>
-      <h3>Nitumie majibu yangu kwa barua pepe</h3>
+    <!-- "Email me my results": opens the visitor's email app; the address joins Brevo list #6 -->
+    <div class="ck-email" data-ck-email data-ck-email-action="https://762f4fc9.sibforms.com/serve/MUIFAHr8Su0WLMQXLCaHet44muhQTQoCcioFvrsM5O5zad3ONL6lRdbnfS0tZzP9cZgYIejhz-6WFENUZ94FzG9ogexhKO4aKMAmJSyIex6b51a0w3DtZ47kT_x1_I0E1G4oJBvvUj7TXErqXsbjtMZip1VAbIg3_4CVTQZgmb32rn9Ka-0UINv7ko_pIgWeQP7esPhxUMRJ_LXtHg==" hidden>
+      <h3>Nitumie majibu yangu kwa barua pepe (email)</h3>
       <form method="post" target="_blank">
-        <input type="email" name="EMAIL" placeholder="Barua pepe yako" autocomplete="email" required>
-        <input type="hidden" name="RESULTS" value="">
-        <button class="ck-btn" type="submit">Tuma</button>
+        <input type="email" name="EMAIL" placeholder="Barua pepe (email) yako" aria-label="Barua pepe (email) yako" autocomplete="email" required>
+        <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;">
+        <button class="ck-btn" type="submit">Tuma majibu yangu</button>
       </form>
       <p class="ck-email-msg" role="status"></p>
-      <small>Tutakutumia pia ushauri wa bure mara kwa mara. Unaweza kujiondoa wakati wowote.</small>
+      <small>Programu yako ya barua pepe (email) itafunguka ikiwa na majibu yako: bonyeza Tuma (Send) tu. Anwani yako (si majibu yako) itaingia pia kwenye orodha yetu ya ushauri wa bure. Unaweza kujiondoa wakati wowote.</small>
     </div>
 
     <div class="ck-disclaimer">Kikokotoo (calculator) hiki kinakupa makadirio tu. Ni kwa mfanyakazi mkazi wa Tanzania Bara mwenye kazi moja. Si ushauri wa kodi, wa kisheria wala wa fedha. Hati yako ya mshahara inaweza kutofautiana kwa sababu ya posho au makato mengine. Hakikisha hesabu za mwisho na TRA, NSSF au mwajiri wako.</div>

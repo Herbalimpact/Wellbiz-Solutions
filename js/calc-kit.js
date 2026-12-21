@@ -129,9 +129,14 @@
       sources: 'Sources',
       email: 'Email me my results',
       emailPh: 'Your email address',
-      emailBtn: 'Send',
-      emailNote: 'We will also send you occasional free tips. Unsubscribe any time.',
-      emailOk: 'Thank you! Check your inbox.',
+      emailBtn: 'Email my results',
+      emailNote: 'Your email app will open with your results filled in, addressed to you: just press Send. Your address (not your results) also joins our free tips list. Unsubscribe any time.',
+      emailOk: 'Your email app should now be open with your results. Press Send to keep them.',
+      emailGmail: 'Nothing opened? Use Gmail',
+      emailJoined: 'You are also on our free tips list.',
+      emailNoList: 'We could not add you to the tips list just now, but you can still email your results.',
+      emailFirst: 'Please fill in the calculator first, so there are results to send.',
+      emailSubject: 'My results',
       emailBad: 'Please enter a valid email address.',
       moneyDisclaimer: 'This calculator gives an estimate only. It is not tax, legal or financial advice. Check the final figures with TRA, NSSF, your employer or your lender.',
       healthDisclaimer: 'This tool gives general information only. It is not a diagnosis and does not replace a doctor. If you are worried about your health, see a qualified health worker.',
@@ -142,12 +147,17 @@
       lastChecked: 'Viwango vilihakikiwa mara ya mwisho',
       source: 'Chanzo',
       sources: 'Vyanzo',
-      email: 'Nitumie majibu yangu kwa barua pepe',
-      emailPh: 'Barua pepe yako',
-      emailBtn: 'Tuma',
-      emailNote: 'Tutakutumia pia ushauri wa bure mara kwa mara. Unaweza kujiondoa wakati wowote.',
-      emailOk: 'Asante! Angalia barua pepe yako.',
-      emailBad: 'Tafadhali andika barua pepe sahihi.',
+      email: 'Nitumie majibu yangu kwa barua pepe (email)',
+      emailPh: 'Barua pepe (email) yako',
+      emailBtn: 'Tuma majibu yangu',
+      emailNote: 'Programu yako ya barua pepe (email) itafunguka ikiwa na majibu yako: bonyeza Tuma (Send) tu. Anwani yako (si majibu yako) itaingia pia kwenye orodha yetu ya ushauri wa bure. Unaweza kujiondoa wakati wowote.',
+      emailOk: 'Programu yako ya barua pepe (email) sasa iwe imefunguka ikiwa na majibu yako. Bonyeza Tuma (Send) ili ubaki nayo.',
+      emailGmail: 'Haijafunguka? Tumia Gmail',
+      emailJoined: 'Pia umeingia kwenye orodha yetu ya ushauri wa bure.',
+      emailNoList: 'Hatukuweza kukuingiza kwenye orodha ya ushauri kwa sasa, lakini bado unaweza kujitumia majibu yako.',
+      emailFirst: 'Tafadhali jaza kwanza kikokotoo (calculator), ili kuwe na majibu ya kutuma.',
+      emailSubject: 'Majibu yangu',
+      emailBad: 'Tafadhali andika barua pepe (email) sahihi.',
       moneyDisclaimer: 'Kikokotoo (calculator) hiki kinakupa makadirio tu. Si ushauri wa kodi, wa kisheria wala wa fedha. Hakikisha hesabu za mwisho na TRA, NSSF, mwajiri wako au anayekukopesha.',
       healthDisclaimer: 'Zana hii inatoa taarifa za jumla tu. Si kipimo cha ugonjwa na haichukui nafasi ya daktari. Kama una wasiwasi kuhusu afya yako, muone mtaalamu wa afya.',
       fixErrors: 'Tafadhali angalia visanduku vilivyowekewa alama.'
@@ -204,20 +214,63 @@
     });
   }
 
-  // "Email me my results" slot. Stays hidden until a Brevo form URL is set in data-ck-email-action.
+  // Links that open a ready-written email from the visitor to themselves.
+  function emailLinks(to, subject, body) {
+    var q = encodeURIComponent, text = String(body).replace(/\r?\n/g, '\r\n');
+    return {
+      mailto: 'mailto:' + q(to).replace(/%40/g, '@') + '?subject=' + q(subject) + '&body=' + q(text),
+      gmail: 'https://mail.google.com/mail/?view=cm&fs=1&to=' + q(to) + '&su=' + q(subject) + '&body=' + q(text)
+    };
+  }
+
+  // "Email me my results" box. Shown only when a Brevo form URL is set in data-ck-email-action.
+  // On submit: (1) the visitor's own email app opens with the results filled in, (2) the address alone joins the
+  // Brevo newsletter list. The results are never sent to Brevo or to us (they can be health or money details).
   function initEmail(getSummary) {
     $all('[data-ck-email]').forEach(function (box) {
       var action = box.getAttribute('data-ck-email-action');
       if (!action) { box.hidden = true; return; }
       box.hidden = false;
-      var form = $('form', box), input = $('input[type="email"]', box), msg = $('.ck-email-msg', box), hidden = $('input[name="RESULTS"]', box);
+      var form = $('form', box), input = $('input[type="email"]', box), msg = $('.ck-email-msg', box), btn = $('button', box);
       if (!form) return;
-      form.setAttribute('action', action);
+      form.setAttribute('novalidate', '');
       form.addEventListener('submit', function (e) {
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(input.value.trim())) {
-          e.preventDefault(); msg.textContent = t('emailBad'); input.setAttribute('aria-invalid', 'true'); return;
+        e.preventDefault();
+        var to = input.value.trim(), result = $('#ck-result');
+        var summary = getSummary && !(result && result.hidden) ? getSummary() : '';
+        if (!summary) { msg.textContent = t('emailFirst'); return; }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(to)) {
+          msg.textContent = t('emailBad'); input.setAttribute('aria-invalid', 'true'); input.focus(); return;
         }
-        if (hidden && getSummary) hidden.value = getSummary();
+        input.setAttribute('aria-invalid', 'false');
+        var canonical = $('link[rel="canonical"]');
+        var title = ($('h1') || {}).textContent || document.title;
+        var links = emailLinks(to, t('emailSubject') + ': ' + title.trim(), summary + '\n\n' + (canonical ? canonical.href : location.href));
+
+        var data = new FormData(), trap = $('input[name="email_address_check"]', box);
+        data.append('EMAIL', to);
+        data.append('email_address_check', trap ? trap.value : '');
+        data.append('locale', 'en');
+        data.append('html_type', 'simple');
+        btn.disabled = true;
+        fetch(action, { method: 'POST', mode: 'no-cors', body: data, keepalive: true }).then(function () {
+          if (window.goatcounter && window.goatcounter.count) {
+            window.goatcounter.count({ path: 'calculator-email-signup', title: 'Calculator email sign-up', event: true });
+          }
+          return 'emailJoined';
+        }, function () { return 'emailNoList'; }).then(function (key) {
+          btn.disabled = false;
+          msg.appendChild(document.createTextNode(' ' + t(key)));
+        });
+
+        msg.textContent = t('emailOk') + ' ';
+        var g = document.createElement('a');
+        g.href = links.gmail; g.target = '_blank'; g.rel = 'noopener'; g.textContent = t('emailGmail');
+        msg.appendChild(g);
+        msg.appendChild(document.createTextNode('.'));
+        var a = document.createElement('a');
+        a.href = links.mailto; a.style.display = 'none';
+        box.appendChild(a); a.click(); box.removeChild(a);
       });
     });
   }
@@ -237,11 +290,11 @@
   }
 
   return {
-    version: '1.1.0', LAST_CHECKED: LAST_CHECKED, TZ: TZ, T: T,
+    version: '1.2.0', LAST_CHECKED: LAST_CHECKED, TZ: TZ, T: T,
     toNumber: toNumber, round: round, fmt: fmt, tsh: tsh,
     paye: paye, payeBandIndex: payeBandIndex, netPay: netPay, employerCost: employerCost,
     vatAdd: vatAdd, vatRemove: vatRemove,
-    lang: lang, t: t, dateText: dateText, whatsappUrl: whatsappUrl,
+    lang: lang, t: t, dateText: dateText, whatsappUrl: whatsappUrl, emailLinks: emailLinks,
     $: $, $all: $all, esc: esc, readField: readField,
     initShare: initShare, initEmail: initEmail, initChecked: initChecked, init: init
   };

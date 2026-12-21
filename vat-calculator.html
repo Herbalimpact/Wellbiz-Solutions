@@ -70,16 +70,16 @@
       <div class="ck-btns"><a class="ck-btn ck-wa" data-ck-share href="#">Share on WhatsApp</a></div>
     </div>
 
-    <!-- "Email me my results": hidden until a Brevo form URL goes in data-ck-email-action (plan row 18) -->
-    <div class="ck-email" data-ck-email data-ck-email-action="" hidden>
+    <!-- "Email me my results": opens the visitor's email app; the address joins Brevo list #6 -->
+    <div class="ck-email" data-ck-email data-ck-email-action="https://762f4fc9.sibforms.com/serve/MUIFAHr8Su0WLMQXLCaHet44muhQTQoCcioFvrsM5O5zad3ONL6lRdbnfS0tZzP9cZgYIejhz-6WFENUZ94FzG9ogexhKO4aKMAmJSyIex6b51a0w3DtZ47kT_x1_I0E1G4oJBvvUj7TXErqXsbjtMZip1VAbIg3_4CVTQZgmb32rn9Ka-0UINv7ko_pIgWeQP7esPhxUMRJ_LXtHg==" hidden>
       <h3>Email me my results</h3>
       <form method="post" target="_blank">
-        <input type="email" name="EMAIL" placeholder="Your email address" autocomplete="email" required>
-        <input type="hidden" name="RESULTS" value="">
-        <button class="ck-btn" type="submit">Send</button>
+        <input type="email" name="EMAIL" placeholder="Your email address" aria-label="Your email address" autocomplete="email" required>
+        <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;">
+        <button class="ck-btn" type="submit">Email my results</button>
       </form>
       <p class="ck-email-msg" role="status"></p>
-      <small>We will also send you occasional free tips. Unsubscribe any time.</small>
+      <small>Your email app will open with your results filled in, addressed to you: just press Send. Your address (not your results) also joins our free tips list. Unsubscribe any time.</small>
     </div>
 
     <div class="ck-disclaimer">This calculator gives an estimate only, at the 18% standard VAT rate for Tanzania Mainland. It is not tax, legal or financial advice. Some goods and services are exempt or zero-rated, and Zanzibar has its own rate. Check with TRA or a tax adviser before you file a return or set prices.</div>
